@@ -5,7 +5,7 @@ I was annoyed that it came with no template for cutting out the hole in the pump
 
 **How To Use**
 
-Download LibreCAD for free to print this: Make sure to Ctrl+P then on the screen with CAD drawing on the white background change the aspect ratio to 1:1 found at the top toolbar, then Ctrl+P again and you have a printed acurately sized template printed off. Just don't save it to PDF since it won't save true to size....
+Download LibreCAD for free to print this: Make sure to Ctrl+P then on the screen with CAD drawing on the white background, drag the white background to encompass the drawing, then change the aspect ratio to 1:1 found at the top toolbar, then Ctrl+P again and you have a printed acurately sized template printed off. Just don't save it to PDF since it won't save true to size....
 
 <img width="874" height="699" alt="Photo of cad drawing printed and cut out" src="https://github.com/user-attachments/assets/f8c915cd-fc5a-49ae-8513-01b799813a88" />
 
