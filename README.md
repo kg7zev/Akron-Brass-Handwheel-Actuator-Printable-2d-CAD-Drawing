@@ -1,5 +1,5 @@
 # Akron-Brass-Handwheel-Actuator-Printable-2d-CAD-Drawing
-Akron Brass Handwheel Actuator Printable 2d CAD Drawing template for cutting out a hole in the pump panel for it and for locating precise bolt holes for drilling. STYLE 8820,8825,8830,8835 
+Akron Brass Handwheel Actuator Printable 2d CAD Drawing template for cutting out a hole in the pump panel and for locating precise bolt holes for drilling. STYLE 8820,8825,8830,8835 
 
 I was annoyed that it came with no template for cutting out the hole in the pump panel. I also checked the IDEX website. Maybe this saves you 5 minutes...? 
 
